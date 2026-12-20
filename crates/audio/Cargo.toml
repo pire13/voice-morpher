@@ -1,0 +1,12 @@
+[package]
+name = "audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1"
+cpal = "0.15"
+dsp = { path = "../dsp" }
+hound = "3.5"
+ringbuf = "0.4"
